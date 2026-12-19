@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zirui Lang | 郎子睿</title>
+  <meta name="description" content="Academic homepage of Zirui Lang at Beijing Institute of Technology. Research in video generation and efficient inference.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" href="./assets/avocado.png">
+  <link rel="preload" href="./assets/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=35c9364faa">
+  <link rel="alternate" hreflang="zh-CN" href="./zh.html">
+  <script src="./site.js?v=f93179fe6c" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="reading-progress" aria-hidden="true"></div>
+<header class="floating-header">
+  <a class="home-mark" href="#about" aria-label="Zirui Lang">
+    <img src="./assets/avocado.png" alt="" width="192" height="192">
+  </a>
+  <nav class="floating-nav" aria-label="Main navigation">
+    <a href="#about" aria-current="location">About</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects-heading">Projects</a>
+  </nav>
+  <div class="header-tools">
+    <a class="language" href="./zh.html" lang="zh-CN" aria-label="简体中文">中文</a>
+    <button class="theme-toggle" type="button" data-theme-toggle hidden aria-label="Dark theme" aria-pressed="false"><span data-theme-icon aria-hidden="true">☾</span></button>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+  <section class="profile" id="about" aria-labelledby="profile-name">
+    <aside class="profile-aside">
+      <div class="portrait">
+        <img src="./assets/portrait-selected.webp" width="1254" height="1254" alt="Zirui Lang by a lake at dusk">
+        <div class="profile-dock">
+          <a href="mailto:langzirui@bit.edu.cn">Email</a>
+          <a href="https://github.com/langzirui3-sys">GitHub</a>
+          <a href="https://xhslink.com/o/2HH6Hsp5boS">RedNote</a>
+        </div>
+      </div>
+      <a class="profile-email" href="mailto:langzirui@bit.edu.cn">langzirui@bit.edu.cn</a>
+    </aside>
+    <div class="biography">
+      <div class="profile-names"><h1 id="profile-name">Zirui Lang</h1><span lang="zh-CN">郎子睿</span></div>
+      <p>I’m an undergraduate in Electrical and Information Engineering at <a href="https://www.bit.edu.cn/"><img class="inline-mark mark-bit" src="./assets/bit-seal.webp" alt="" width="192" height="192">Beijing Institute of Technology</a>, where I’m part of Teli College.</p><p>I work on <strong>video generation and efficient inference</strong>. My recent projects look at how large and small models can work together for video super-resolution and autoregressive generation.</p><p>I’m a research intern at <a href="https://sjtu-deng-lab.github.io/"><img class="inline-mark mark-sjtu" src="./assets/sjtu-seal.webp" alt="" width="192" height="192">DENG Lab, Shanghai Jiao Tong University</a> and am also with the Infra Center at <a href="https://physis.inc/"><img class="inline-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">Physis (逆矩阵科技)</a>.</p>
+    </div>
+  </section>
+  <section class="academic-section" id="news" aria-labelledby="news-heading">
+    <div class="section-heading">
+      <h2 id="news-heading">News</h2>
+      <button class="text-button" type="button" data-dialog="news-dialog" hidden>All news</button>
+    </div>
+    <ul class="news-list"><li><time datetime="2026-12">Dec. 2026</time><span><a href="#paper-relay">RelayVSR</a> was accepted at <strong>ICLR 2027</strong>.</span></li><li><time datetime="2026-12">Dec. 2026</time><span><a href="#paper-kad-ntt">KAD-NTT</a> was accepted by <strong>IEEE TCAD</strong>.</span></li><li><time datetime="2026-12">Dec. 2026</time><span>Our <a href="#paper-videorender">VideoRender</a> survey is available on arXiv.</span></li><li><time datetime="2026-11">Nov. 2026</time><span><a href="#paper-forcing">Collaborative Forcing</a> is now on arXiv. I’m a co-first author, listed first.</span></li><noscript><li><time datetime="2026-07">Jul. 2026</time><span>Joined the Infra Center at <a href="https://physis.inc/"><img class="inline-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">Physis (逆矩阵科技)</a>.</span></li><li><time datetime="2024-09">Sep. 2024</time><span>Started my undergraduate studies at Beijing Institute of Technology.</span></li></noscript></ul>
+  </section>
+  <section class="academic-section" id="research" aria-labelledby="research-heading">
+    <div class="section-heading"><h2 id="research-heading">Publications</h2></div>
+    <div id="paper-forcing"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/forcing-method.webp" data-dialog="forcing-figure-dialog" aria-label="Enlarge Collaborative Forcing Figure 2">
+            <img src="./assets/forcing-method.webp" alt="Collaborative Forcing overview showing RankPulse, StateBridge, and FuseStep" loading="lazy" width="2042" height="1314">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Figure 2 · Method overview</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://arxiv.org/abs/2611.37541" lang="en">Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation</a> <span class="venue">Preprint</span></h3>
+        <p class="authors" lang="en"><strong>Zirui Lang*</strong>, Xijun Wang*, Wenbiao Zhao, Runzhong Qiao, Saining Zhang</p>
+        <p class="paper-role">* Equal contribution · listed first</p>
+        <div class="channels"><a href="https://arxiv.org/abs/2611.37541">Paper</a><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/">Project</a><a href="https://github.com/langzirui3-sys/collaborative-forcing-release">Code</a><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/demo.html?case=M5">Compare videos</a><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/media/project-teaser.mp4" data-dialog="teaser-dialog">Project video (1:18)</a></div>
+        <p class="paper-description">The effective rank of draft features decides when a larger model takes over. At each handoff, the method preserves the draft model’s valid KV cache and adds the committed outputs, without additional training.</p>
+        <p class="paper-result"><strong>1.84–2.21×</strong> end-to-end speedup in the original evaluation on one H200, including video encoding.</p>
+      </div>
+    </article></div>
+    <div id="paper-relay"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/relay-method.webp" data-dialog="relay-figure-dialog" aria-label="Enlarge RelayVSR Figure 2">
+            <img src="./assets/relay-method.webp" alt="RelayVSR framework and training stages" loading="lazy" width="1454" height="799">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Figure 2 · Framework and training</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://arxiv.org/abs/2609.37850" lang="en">RelayVSR: Large-Small Model Collaboration for Efficient Real-World Video Super-Resolution</a> <span class="venue accepted">ICLR 2027</span></h3>
+        <p class="authors" lang="en">Xijun Wang, Xin Li, <strong>Zirui Lang</strong>, Suhang Yao, Haoran Li, Zhibo Chen</p>
+        <p class="paper-role">Third author</p>
+        <div class="channels"><a href="https://arxiv.org/abs/2609.37850">Paper</a><a href="https://kopperx.github.io/RelayVSR/">Project</a><a href="https://github.com/kopperx/RelayVSR">Code</a></div>
+        <p class="paper-description">A large model supplies sparse keyframe references for a lightweight streaming decoder. I worked on the streaming architecture, keyframe caching, and collaborative post-training.</p>
+        <p class="paper-result"><strong>29.29 FPS</strong> at 1080p on one A100 80GB, in dual-endpoint mode with a 15-frame reference interval.</p>
+      </div>
+    </article></div>
+    <div id="paper-kad-ntt"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/kad-ntt-figure-3.png" data-dialog="kad-figure-dialog" aria-label="Enlarge KAD-NTT Figure 3">
+            <img src="./assets/kad-ntt-figure-3.png" alt="Architecture of the compatible radix-2/4 KAD-NTT accelerator" loading="lazy" width="1215" height="615">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Figure 3 · KAD-NTT architecture</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://doi.org/10.1109/TCAD.2026.3761098" lang="en">KAD-NTT: A Compatible Address Conflict-Free Lightweight NTT Accelerator for ML-KEM and ML-DSA in IoT</a> <span class="venue accepted">IEEE TCAD · 2026</span></h3>
+        <p class="authors" lang="en">Xiyan Dong, Xinghua Wang, Yan Xu, <strong>Zirui Lang</strong>, Ruyi Ying, Jingqi Zhang, Jiakun Li, An Wang, Liehuang Zhu</p>
+        <p class="paper-role">Fourth author</p>
+        <div class="channels"><a href="https://doi.org/10.1109/TCAD.2026.3761098">Paper on IEEE Xplore</a></div>
+        <p class="paper-description">A lightweight number-theoretic transform (NTT) accelerator for IoT devices, with conflict-free memory addressing and support for both ML-KEM and ML-DSA.</p>
+      </div>
+    </article></div>
+    <div id="paper-videorender"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/videorender-ladder.webp" data-dialog="videorender-figure-dialog" aria-label="Enlarge VideoRender Figure 4">
+            <img src="./assets/videorender-ladder.webp" alt="VideoRender’s framework for classifying inputs to generative video renderers" loading="lazy" width="1999" height="1002">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>Figure 4 · Specification ladder</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://arxiv.org/abs/2612.02428" lang="en">Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</a> <span class="venue">Survey preprint</span></h3>
+        <p class="authors" lang="en">Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, <strong>Zirui Lang★</strong>, Guian Fang, et al.</p>
+        <p class="paper-role">Co-first author · ★ Core contributor</p>
+        <div class="channels"><a href="https://arxiv.org/abs/2612.02428">Paper</a><a href="https://genrender-hub.github.io/">Project</a><a href="https://github.com/GenRender-Hub/Awesome-Generative-Renderers">Reading list</a></div>
+        <p class="paper-description">This survey looks at how video models turn prompts, references, and external scene states into rendered video. It compares how existing systems specify the scene and where the video model fills in details.</p>
+        <p class="paper-result"><strong>347</strong> cited works · <strong>72</strong> compared systems · <strong>30</strong> benchmarks.</p>
+      </div>
+    </article></div>
+  </section>
+  <section class="academic-section" id="experience" aria-labelledby="experience-heading">
+    <div class="section-heading"><h2 id="experience-heading">Experience</h2></div>
+    <ol class="experience-list">
+      <li>
+        <img class="organization-mark mark-sjtu" src="./assets/sjtu-seal.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://sjtu-deng-lab.github.io/">DENG Lab, Shanghai Jiao Tong University</a></h3><p>Research Intern</p></div>
+        <span class="experience-date">Oct. 2026 – Present</span>
+      </li>
+      <li>
+        <img class="organization-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://physis.inc/">Physis (逆矩阵科技)</a></h3><p>Infra Center</p></div>
+        <span class="experience-date">Jul. 2026 – Present</span>
+      </li>
+      <li>
+        <img class="organization-mark mark-ustc" src="./assets/ustc-seal.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://www.ustc.edu.cn/">University of Science and Technology of China</a></h3><p>Research Intern</p></div>
+        <span class="experience-date">Apr. 2026 – Sep. 2026</span>
+      </li>
+      <li>
+        <img class="organization-mark mark-bit" src="./assets/bit-seal.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://www.bit.edu.cn/">Beijing Institute of Technology</a></h3>
+          <p>Teli College · B.Eng. in Electrical and Information Engineering</p>
+        </div>
+        <span class="experience-date">Sep. 2024 – Present</span>
+      </li>
+    </ol>
+  </section>
+  <section class="academic-section" id="projects" aria-labelledby="projects-heading">
+    <div class="section-heading"><h2 id="projects-heading">Projects</h2></div>
+    <ul class="repositories"><li><a href="https://github.com/kopperx/RelayVSR">
+          <strong lang="en">RelayVSR</strong><span class="repo-owner">kopperx</span>
+          <span class="repo-stars" data-repo="kopperx/RelayVSR" hidden></span>
+          <span class="repo-link">GitHub</span>
+        </a></li><li><a href="https://github.com/langzirui3-sys/collaborative-forcing-release">
+          <strong lang="en">Collaborative Forcing</strong><span class="repo-owner">langzirui3-sys</span>
+          <span class="repo-stars" data-repo="langzirui3-sys/collaborative-forcing-release" hidden></span>
+          <span class="repo-link">GitHub</span>
+        </a></li></ul>
+  </section>
+  <section class="academic-section" id="awards" aria-labelledby="awards-heading">
+    <div class="section-heading"><h2 id="awards-heading">Awards and Honors</h2></div>
+    <ul class="award-list">
+      <li><time datetime="2026">2026</time><strong>Xiaomi Scholarship</strong></li>
+      <li><time datetime="2025">2025</time><strong>National Scholarship</strong></li>
+      <li><time datetime="2024">2024</time><strong>Yuanmeng Scholarship (Grand Prize)</strong></li>
+    </ul>
+  </section>
+  <section class="academic-section" id="outside-research" aria-labelledby="outside-research-heading">
+    <div class="section-heading"><h2 id="outside-research-heading">Outside research</h2></div>
+    <div class="personal-note">
+      <p>I like running, reading classical Chinese poetry, singing, and exploring new places when I travel. I love avocados and have a soft spot for rabbits.</p>
+      <img src="./assets/rabbit.png" alt="" width="192" height="192" loading="lazy">
+    </div>
+  </section>
+</main>
+<footer class="contact" id="contact">
+  <div class="page-wrap">
+    <h2>Get in touch</h2>
+    <a class="email-pill" href="mailto:langzirui@bit.edu.cn">langzirui@bit.edu.cn</a>
+    <p class="footer-credit">Zirui Lang · <a href="https://w-r-s.github.io/">Design reference</a></p>
+  </div>
+</footer>
+<a class="back-top" href="#about" aria-label="Back to top" hidden>↑</a>
+<dialog class="site-dialog" id="news-dialog" aria-labelledby="news-dialog-heading">
+  <div class="dialog-header"><h2 id="news-dialog-heading">All news</h2>
+    <form method="dialog"><button type="submit" aria-label="Close">×</button></form></div>
+  <ul class="news-list"><li><time datetime="2026-12">Dec. 2026</time><span><a href="#paper-relay">RelayVSR</a> was accepted at <strong>ICLR 2027</strong>.</span></li><li><time datetime="2026-12">Dec. 2026</time><span><a href="#paper-kad-ntt">KAD-NTT</a> was accepted by <strong>IEEE TCAD</strong>.</span></li><li><time datetime="2026-12">Dec. 2026</time><span>Our <a href="#paper-videorender">VideoRender</a> survey is available on arXiv.</span></li><li><time datetime="2026-11">Nov. 2026</time><span><a href="#paper-forcing">Collaborative Forcing</a> is now on arXiv. I’m a co-first author, listed first.</span></li><li><time datetime="2026-07">Jul. 2026</time><span>Joined the Infra Center at <a href="https://physis.inc/"><img class="inline-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">Physis (逆矩阵科技)</a>.</span></li><li><time datetime="2024-09">Sep. 2024</time><span>Started my undergraduate studies at Beijing Institute of Technology.</span></li></ul>
+</dialog>
+<dialog class="site-dialog media-dialog" id="teaser-dialog" aria-labelledby="teaser-heading">
+  <div class="dialog-header"><h2 id="teaser-heading">Collaborative Forcing · official project teaser</h2>
+    <form method="dialog"><button type="submit" aria-label="Close">×</button></form></div>
+  <video controls playsinline preload="none" poster="https://langzirui3-sys.github.io/collaborative-forcing-project/assets/project-teaser.webp" width="1920" height="1080">
+    <source src="https://langzirui3-sys.github.io/collaborative-forcing-project/media/project-teaser.mp4" type="video/mp4">
+  </video>
+  <a href="https://langzirui3-sys.github.io/collaborative-forcing-project/#teaser">Watch on the project page</a>
+</dialog>
+<dialog class="site-dialog media-dialog" id="relay-figure-dialog" aria-label="Enlarge RelayVSR Figure 2">
+  <div class="dialog-header"><h2>Figure 2 · Framework and training</h2>
+    <form method="dialog"><button type="submit" aria-label="Close">×</button></form></div>
+  <img src="./assets/relay-method.webp" alt="RelayVSR framework and training stages" loading="lazy" width="1454" height="799">
+</dialog>
+<dialog class="site-dialog media-dialog" id="forcing-figure-dialog" aria-label="Enlarge Collaborative Forcing Figure 2">
+  <div class="dialog-header"><h2>Figure 2 · Method overview</h2>
+    <form method="dialog"><button type="submit" aria-label="Close">×</button></form></div>
+  <img src="./assets/forcing-method.webp" alt="Collaborative Forcing overview showing RankPulse, StateBridge, and FuseStep" loading="lazy" width="2042" height="1314">
+</dialog>
+<dialog class="site-dialog media-dialog" id="videorender-figure-dialog" aria-label="Enlarge VideoRender Figure 4">
+  <div class="dialog-header"><h2>Figure 4 · Specification ladder</h2>
+    <form method="dialog"><button type="submit" aria-label="Close">×</button></form></div>
+  <img src="./assets/videorender-ladder.webp" alt="VideoRender’s framework for classifying inputs to generative video renderers" loading="lazy" width="1999" height="1002">
+</dialog>
+<dialog class="site-dialog media-dialog" id="kad-figure-dialog" aria-label="Enlarge KAD-NTT Figure 3">
+  <div class="dialog-header"><h2>Figure 3 · KAD-NTT architecture</h2>
+    <form method="dialog"><button type="submit" aria-label="Close">×</button></form></div>
+  <img src="./assets/kad-ntt-figure-3.png" alt="Architecture of the compatible radix-2/4 KAD-NTT accelerator" loading="lazy" width="1215" height="615">
+</dialog>
+</body>
+</html>

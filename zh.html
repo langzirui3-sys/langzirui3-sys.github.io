@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>郎子睿 | Zirui Lang</title>
+  <meta name="description" content="郎子睿的学术主页。北京理工大学本科生，研究视频生成和推理加速。">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/png" href="./assets/avocado.png">
+  <link rel="preload" href="./assets/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=35c9364faa">
+  <link rel="alternate" hreflang="en" href="./index.html">
+  <script src="./site.js?v=f93179fe6c" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"></div>
+<header class="floating-header">
+  <a class="home-mark" href="#about" aria-label="郎子睿">
+    <img src="./assets/avocado.png" alt="" width="192" height="192">
+  </a>
+  <nav class="floating-nav" aria-label="主导航">
+    <a href="#about" aria-current="location">简介</a>
+    <a href="#research">研究</a>
+    <a href="#experience">经历</a>
+    <a href="#projects-heading">项目</a>
+  </nav>
+  <div class="header-tools">
+    <a class="language" href="./index.html" lang="en" aria-label="English">EN</a>
+    <button class="theme-toggle" type="button" data-theme-toggle hidden aria-label="深色模式" aria-pressed="false"><span data-theme-icon aria-hidden="true">☾</span></button>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+  <section class="profile" id="about" aria-labelledby="profile-name">
+    <aside class="profile-aside">
+      <div class="portrait">
+        <img src="./assets/portrait-selected.webp" width="1254" height="1254" alt="郎子睿在湖边的照片">
+        <div class="profile-dock">
+          <a href="mailto:langzirui@bit.edu.cn">邮件</a>
+          <a href="https://github.com/langzirui3-sys">GitHub</a>
+          <a href="https://xhslink.com/o/2HH6Hsp5boS">小红书</a>
+        </div>
+      </div>
+      <a class="profile-email" href="mailto:langzirui@bit.edu.cn">langzirui@bit.edu.cn</a>
+    </aside>
+    <div class="biography">
+      <div class="profile-names"><h1 id="profile-name">郎子睿</h1><span lang="en">Zirui Lang</span></div>
+      <p>我是<a href="https://www.bit.edu.cn/"><img class="inline-mark mark-bit" src="./assets/bit-seal.webp" alt="" width="192" height="192">北京理工大学</a>特立书院电子信息工程专业的本科生。</p><p>我主要做<strong>视频生成和推理加速</strong>。最近两项工作里，我在研究大小模型怎么协作，把视频超分和自回归生成做得更快。</p><p>我目前是<a href="https://sjtu-deng-lab.github.io/"><img class="inline-mark mark-sjtu" src="./assets/sjtu-seal.webp" alt="" width="192" height="192">上海交通大学 DENG Lab</a>的研究实习生，也在<a href="https://physis.inc/"><img class="inline-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">逆矩阵科技（Physis）</a>的 Infra 中心。</p>
+    </div>
+  </section>
+  <section class="academic-section" id="news" aria-labelledby="news-heading">
+    <div class="section-heading">
+      <h2 id="news-heading">动态</h2>
+      <button class="text-button" type="button" data-dialog="news-dialog" hidden>全部动态</button>
+    </div>
+    <ul class="news-list"><li><time datetime="2026-12">2026.12</time><span><a href="#paper-relay">RelayVSR</a> 获 <strong>ICLR 2027</strong> 接收。</span></li><li><time datetime="2026-12">2026.12</time><span><a href="#paper-kad-ntt">KAD-NTT</a> 获 <strong>IEEE TCAD</strong> 接收。</span></li><li><time datetime="2026-12">2026.12</time><span><a href="#paper-videorender">VideoRender</a> 综述已上线 arXiv。</span></li><li><time datetime="2026-11">2026.11</time><span><a href="#paper-forcing">Collaborative Forcing</a> 预印本已上线 arXiv（共同一作，署名第一）。</span></li><noscript><li><time datetime="2026-07">2026.07</time><span>加入<a href="https://physis.inc/"><img class="inline-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">逆矩阵科技（Physis）</a> Infra 中心。</span></li><li><time datetime="2024-09">2024.09</time><span>入读北京理工大学特立书院。</span></li></noscript></ul>
+  </section>
+  <section class="academic-section" id="research" aria-labelledby="research-heading">
+    <div class="section-heading"><h2 id="research-heading">论文</h2></div>
+    <div id="paper-forcing"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/forcing-method.webp" data-dialog="forcing-figure-dialog" aria-label="放大 Collaborative Forcing 论文图 2">
+            <img src="./assets/forcing-method.webp" alt="Collaborative Forcing 的 RankPulse、StateBridge 和 FuseStep 方法总览" loading="lazy" width="2042" height="1314">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>论文图 2 · 方法总览</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://arxiv.org/abs/2611.37541" lang="en">Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation</a> <span class="venue">预印本</span></h3>
+        <p class="authors" lang="en"><strong>Zirui Lang*</strong>, Xijun Wang*, Wenbiao Zhao, Runzhong Qiao, Saining Zhang</p>
+        <p class="paper-role">* 共同一作 · 署名第一</p>
+        <div class="channels"><a href="https://arxiv.org/abs/2611.37541">论文</a><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/">项目页</a><a href="https://github.com/langzirui3-sys/collaborative-forcing-release">代码</a><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/demo.html?case=M5">视频对比</a><a href="https://langzirui3-sys.github.io/collaborative-forcing-project/media/project-teaser.mp4" data-dialog="teaser-dialog">项目视频（1:18）</a></div>
+        <p class="paper-description">用小模型特征的有效秩决定何时让大模型接管。切换时保留小模型已有的有效 KV 缓存，再补上大模型生成的历史，无需额外训练。</p>
+        <p class="paper-result"><strong>1.84–2.21×</strong> 端到端加速 · 原始主评测，单张 H200，含视频编码。</p>
+      </div>
+    </article></div>
+    <div id="paper-relay"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/relay-method.webp" data-dialog="relay-figure-dialog" aria-label="放大 RelayVSR 论文图 2">
+            <img src="./assets/relay-method.webp" alt="RelayVSR 的整体架构与训练阶段" loading="lazy" width="1454" height="799">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>论文图 2 · 框架与训练</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://arxiv.org/abs/2609.37850" lang="en">RelayVSR: Large-Small Model Collaboration for Efficient Real-World Video Super-Resolution</a> <span class="venue accepted">ICLR 2027</span></h3>
+        <p class="authors" lang="en">Xijun Wang, Xin Li, <strong>Zirui Lang</strong>, Suhang Yao, Haoran Li, Zhibo Chen</p>
+        <p class="paper-role">第三作者</p>
+        <div class="channels"><a href="https://arxiv.org/abs/2609.37850">论文</a><a href="https://kopperx.github.io/RelayVSR/">项目页</a><a href="https://github.com/kopperx/RelayVSR">代码</a></div>
+        <p class="paper-description">大模型为少量关键帧生成参考，轻量模型借此逐帧做超分。我参与了流式架构、关键帧缓存和协同后训练。</p>
+        <p class="paper-result"><strong>29.29 FPS</strong> · 单张 A100 80GB，1080p 双端点模式，15 帧关键帧间隔。</p>
+      </div>
+    </article></div>
+    <div id="paper-kad-ntt"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/kad-ntt-figure-3.png" data-dialog="kad-figure-dialog" aria-label="放大 KAD-NTT 论文图 3">
+            <img src="./assets/kad-ntt-figure-3.png" alt="兼容 Radix-2/4 的 KAD-NTT 加速器架构" loading="lazy" width="1215" height="615">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>论文图 3 · KAD-NTT 架构</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://doi.org/10.1109/TCAD.2026.3761098" lang="en">KAD-NTT: A Compatible Address Conflict-Free Lightweight NTT Accelerator for ML-KEM and ML-DSA in IoT</a> <span class="venue accepted">IEEE TCAD · 2026</span></h3>
+        <p class="authors" lang="en">Xiyan Dong, Xinghua Wang, Yan Xu, <strong>Zirui Lang</strong>, Ruyi Ying, Jingqi Zhang, Jiakun Li, An Wang, Liehuang Zhu</p>
+        <p class="paper-role">第四作者</p>
+        <div class="channels"><a href="https://doi.org/10.1109/TCAD.2026.3761098">IEEE Xplore 论文</a></div>
+        <p class="paper-description">面向物联网设备的轻量级数论变换（NTT）加速器，采用无冲突的内存寻址设计，兼容 ML-KEM 和 ML-DSA。</p>
+      </div>
+    </article></div>
+    <div id="paper-videorender"><article class="publication">
+      <div class="paper-media"><figure class="paper-illustration">
+          <a class="enlarge" href="./assets/videorender-ladder.webp" data-dialog="videorender-figure-dialog" aria-label="放大 VideoRender 论文图 4">
+            <img src="./assets/videorender-ladder.webp" alt="VideoRender 对生成式视频渲染器输入条件的分层框架" loading="lazy" width="1999" height="1002">
+            <span aria-hidden="true">⤢</span>
+          </a>
+          <figcaption>论文图 4 · 条件层级框架</figcaption>
+        </figure></div>
+      <div class="paper-body">
+        <h3><a href="https://arxiv.org/abs/2612.02428" lang="en">Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond</a> <span class="venue">综述预印本</span></h3>
+        <p class="authors" lang="en">Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin, <strong>Zirui Lang★</strong>, Guian Fang, et al.</p>
+        <p class="paper-role">共同第一作者 · ★ 核心贡献者</p>
+        <div class="channels"><a href="https://arxiv.org/abs/2612.02428">论文</a><a href="https://genrender-hub.github.io/">项目页</a><a href="https://github.com/GenRender-Hub/Awesome-Generative-Renderers">论文清单</a></div>
+        <p class="paper-description">这篇综述梳理视频模型如何根据提示词、参考素材和外部场景状态渲染视频，对比不同系统能显式指定哪些内容，又把哪些细节交给模型生成。</p>
+        <p class="paper-result">引用 <strong>347</strong> 项研究，对比 <strong>72</strong> 个系统，整理 <strong>30</strong> 项基准。</p>
+      </div>
+    </article></div>
+  </section>
+  <section class="academic-section" id="experience" aria-labelledby="experience-heading">
+    <div class="section-heading"><h2 id="experience-heading">经历</h2></div>
+    <ol class="experience-list">
+      <li>
+        <img class="organization-mark mark-sjtu" src="./assets/sjtu-seal.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://sjtu-deng-lab.github.io/">上海交通大学 DENG Lab</a></h3><p>研究实习生</p></div>
+        <span class="experience-date">2026.10 至今</span>
+      </li>
+      <li>
+        <img class="organization-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://physis.inc/">逆矩阵科技（Physis）</a></h3><p>Infra 中心</p></div>
+        <span class="experience-date">2026.07 至今</span>
+      </li>
+      <li>
+        <img class="organization-mark mark-ustc" src="./assets/ustc-seal.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://www.ustc.edu.cn/">中国科学技术大学</a></h3><p>研究实习生</p></div>
+        <span class="experience-date">2026.04 – 2026.09</span>
+      </li>
+      <li>
+        <img class="organization-mark mark-bit" src="./assets/bit-seal.webp" alt="" width="192" height="192">
+        <div><h3><a href="https://www.bit.edu.cn/">北京理工大学</a></h3>
+          <p>特立书院 · 电子信息工程本科</p>
+        </div>
+        <span class="experience-date">2024.09 至今</span>
+      </li>
+    </ol>
+  </section>
+  <section class="academic-section" id="projects" aria-labelledby="projects-heading">
+    <div class="section-heading"><h2 id="projects-heading">项目</h2></div>
+    <ul class="repositories"><li><a href="https://github.com/kopperx/RelayVSR">
+          <strong lang="en">RelayVSR</strong><span class="repo-owner">kopperx</span>
+          <span class="repo-stars" data-repo="kopperx/RelayVSR" hidden></span>
+          <span class="repo-link">GitHub</span>
+        </a></li><li><a href="https://github.com/langzirui3-sys/collaborative-forcing-release">
+          <strong lang="en">Collaborative Forcing</strong><span class="repo-owner">langzirui3-sys</span>
+          <span class="repo-stars" data-repo="langzirui3-sys/collaborative-forcing-release" hidden></span>
+          <span class="repo-link">GitHub</span>
+        </a></li></ul>
+  </section>
+  <section class="academic-section" id="awards" aria-labelledby="awards-heading">
+    <div class="section-heading"><h2 id="awards-heading">奖项</h2></div>
+    <ul class="award-list">
+      <li><time datetime="2026">2026</time><strong>小米奖学金</strong></li>
+      <li><time datetime="2025">2025</time><strong>国家奖学金</strong></li>
+      <li><time datetime="2024">2024</time><strong>圆梦特等奖奖学金</strong></li>
+    </ul>
+  </section>
+  <section class="academic-section" id="outside-research" aria-labelledby="outside-research-heading">
+    <div class="section-heading"><h2 id="outside-research-heading">科研之外</h2></div>
+    <div class="personal-note">
+      <p>我喜欢跑步、读古诗词和唱歌，也喜欢旅行，去没到过的地方走走。我爱吃牛油果，也很喜欢小兔子。</p>
+      <img src="./assets/rabbit.png" alt="" width="192" height="192" loading="lazy">
+    </div>
+  </section>
+</main>
+<footer class="contact" id="contact">
+  <div class="page-wrap">
+    <h2>联系</h2>
+    <a class="email-pill" href="mailto:langzirui@bit.edu.cn">langzirui@bit.edu.cn</a>
+    <p class="footer-credit">郎子睿 · <a href="https://w-r-s.github.io/">设计参考</a></p>
+  </div>
+</footer>
+<a class="back-top" href="#about" aria-label="回到顶部" hidden>↑</a>
+<dialog class="site-dialog" id="news-dialog" aria-labelledby="news-dialog-heading">
+  <div class="dialog-header"><h2 id="news-dialog-heading">全部动态</h2>
+    <form method="dialog"><button type="submit" aria-label="关闭">×</button></form></div>
+  <ul class="news-list"><li><time datetime="2026-12">2026.12</time><span><a href="#paper-relay">RelayVSR</a> 获 <strong>ICLR 2027</strong> 接收。</span></li><li><time datetime="2026-12">2026.12</time><span><a href="#paper-kad-ntt">KAD-NTT</a> 获 <strong>IEEE TCAD</strong> 接收。</span></li><li><time datetime="2026-12">2026.12</time><span><a href="#paper-videorender">VideoRender</a> 综述已上线 arXiv。</span></li><li><time datetime="2026-11">2026.11</time><span><a href="#paper-forcing">Collaborative Forcing</a> 预印本已上线 arXiv（共同一作，署名第一）。</span></li><li><time datetime="2026-07">2026.07</time><span>加入<a href="https://physis.inc/"><img class="inline-mark mark-physis" src="./assets/physis-mark.webp" alt="" width="192" height="192">逆矩阵科技（Physis）</a> Infra 中心。</span></li><li><time datetime="2024-09">2024.09</time><span>入读北京理工大学特立书院。</span></li></ul>
+</dialog>
+<dialog class="site-dialog media-dialog" id="teaser-dialog" aria-labelledby="teaser-heading">
+  <div class="dialog-header"><h2 id="teaser-heading">Collaborative Forcing · 官方项目演示</h2>
+    <form method="dialog"><button type="submit" aria-label="关闭">×</button></form></div>
+  <video controls playsinline preload="none" poster="https://langzirui3-sys.github.io/collaborative-forcing-project/assets/project-teaser.webp" width="1920" height="1080">
+    <source src="https://langzirui3-sys.github.io/collaborative-forcing-project/media/project-teaser.mp4" type="video/mp4">
+  </video>
+  <a href="https://langzirui3-sys.github.io/collaborative-forcing-project/#teaser">在项目页观看</a>
+</dialog>
+<dialog class="site-dialog media-dialog" id="relay-figure-dialog" aria-label="放大 RelayVSR 论文图 2">
+  <div class="dialog-header"><h2>论文图 2 · 框架与训练</h2>
+    <form method="dialog"><button type="submit" aria-label="关闭">×</button></form></div>
+  <img src="./assets/relay-method.webp" alt="RelayVSR 的整体架构与训练阶段" loading="lazy" width="1454" height="799">
+</dialog>
+<dialog class="site-dialog media-dialog" id="forcing-figure-dialog" aria-label="放大 Collaborative Forcing 论文图 2">
+  <div class="dialog-header"><h2>论文图 2 · 方法总览</h2>
+    <form method="dialog"><button type="submit" aria-label="关闭">×</button></form></div>
+  <img src="./assets/forcing-method.webp" alt="Collaborative Forcing 的 RankPulse、StateBridge 和 FuseStep 方法总览" loading="lazy" width="2042" height="1314">
+</dialog>
+<dialog class="site-dialog media-dialog" id="videorender-figure-dialog" aria-label="放大 VideoRender 论文图 4">
+  <div class="dialog-header"><h2>论文图 4 · 条件层级框架</h2>
+    <form method="dialog"><button type="submit" aria-label="关闭">×</button></form></div>
+  <img src="./assets/videorender-ladder.webp" alt="VideoRender 对生成式视频渲染器输入条件的分层框架" loading="lazy" width="1999" height="1002">
+</dialog>
+<dialog class="site-dialog media-dialog" id="kad-figure-dialog" aria-label="放大 KAD-NTT 论文图 3">
+  <div class="dialog-header"><h2>论文图 3 · KAD-NTT 架构</h2>
+    <form method="dialog"><button type="submit" aria-label="关闭">×</button></form></div>
+  <img src="./assets/kad-ntt-figure-3.png" alt="兼容 Radix-2/4 的 KAD-NTT 加速器架构" loading="lazy" width="1215" height="615">
+</dialog>
+</body>
+</html>
