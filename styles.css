@@ -118,13 +118,8 @@ video {
   vertical-align: -.21em;
 }
 
-.mark-bit,
-.mark-sjtu {
+.mark-bit {
   border-radius: 50%;
-}
-
-.mark-sjtu {
-  background: #fff;
 }
 
 .mark-physis {
